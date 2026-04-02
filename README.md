@@ -1,16 +1,43 @@
-# React + Vite
+Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple Finance Dashboard project that I built using React and Vite to practice frontend development concepts like component structure, state management, and data visualization.
 
-Currently, two official plugins are available:
+The goal of this project was not to make something very complex, but to create a clean and functional UI that shows financial data in an easy-to-understand way.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 What this project does
 
-## React Compiler
+Shows total balance, income, and expenses
+Displays charts to understand spending
+Lists all transactions
+Allows basic search/filter
+Simulates role-based UI (viewer/admin)
+Shows simple insights from data
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🧠 Tech Used
+React (Vite)
+Recharts (for charts)
+JavaScript
+Basic CSS
+📂 Project Structure
+src/
+ ├── components/
+ │    ├── SummaryCards.jsx
+ │    ├── Charts.jsx
+ │    ├── Transactions.jsx
+ │    ├── Insights.jsx
+ │
+ ├── data/
+ │    └── data.js
+ │
+ ├── App.jsx
+ 
+⚙️ How to run this project
+Clone the repo
+git clone <your-repo-link>
+cd finance-dashboard
+Install dependencies
+npm install
+Install chart library
+npm install recharts
+Start the project
+npm run dev
